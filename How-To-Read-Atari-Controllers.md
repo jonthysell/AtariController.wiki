@@ -14,6 +14,10 @@ Atari 2600 controllers use a standard DB-9 serial port.
 8. Ground.
 9. N/A.
 
+## Classic Joystick ##
+
+The classic joystick is comprised of five simple switches, each of which pulls to ground when pressed.
+
 ## Resources ##
 
 * [Atari 2600 joystick pinout](http://old.pinouts.ru/Inputs/JoystickAtari2600_pinout.shtml)
