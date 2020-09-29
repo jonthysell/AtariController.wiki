@@ -2,9 +2,9 @@ Atari 2600 controllers use a standard DB-9 serial port.
 
 ## DB-9 Pin Layout ##
 
-<img src="https://connector.pinouts.ru/diagram/dsub9f.gif" alt="DB9 Pin Diagram">
+The controller pins are as follows, looking face on to the (female) DB9 plug:
 
-Looking at the (female) end of the controller:
+<img src="https://connector.pinouts.ru/diagram/dsub9f.gif" alt="DB9 Pin Diagram">
 
 1. Input pin (UP), set by the controller.
 2. Input pin (DOWN), set by the controller.
